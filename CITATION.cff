@@ -6,7 +6,7 @@ authors:
   - family-names: "Cáceres Candia"
     given-names: "Ignacio Isaias"
 license: MIT
-repository-code: "https://github.com/icaceresc/hybrid-demand-forecasting"
+repository-code: "https://github.com/icacerescai/hybrid-demand-forecasting"
 keywords:
   - demand forecasting
   - inventory management

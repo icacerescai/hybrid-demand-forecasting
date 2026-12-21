@@ -58,7 +58,7 @@ Requirements: [uv](https://docs.astral.sh/uv/). uv installs Python 3.12 and the 
 [`uv.lock`](uv.lock), the same ones the thesis was run with.
 
 ```bash
-git clone https://github.com/icaceresc/hybrid-demand-forecasting.git
+git clone https://github.com/icacerescai/hybrid-demand-forecasting.git
 cd hybrid-demand-forecasting
 uv sync                                         # create .venv from uv.lock
 uv run python scripts/make_synthetic_data.py    # synthetic data in data/raw/
@@ -105,7 +105,7 @@ docs/figures/   README figure and social preview
 ```
 
 Machine-readable metadata: [`CITATION.cff`](CITATION.cff). Related paper (CACIC 2025):
-[transactional-demand-models](https://github.com/icaceresc/transactional-demand-models).
+[transactional-demand-models](https://github.com/icacerescai/transactional-demand-models).
 
 ## License
 
